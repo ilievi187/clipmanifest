@@ -1,0 +1,6 @@
+{
+  "clips": [
+    {"path": "footage/intro.mkv", "width": 1920, "height": 1080, "fps": "30000/1001", "sample_rate": 48000},
+    {"path": "audio/voice.wav", "sample_rate": 48000}
+  ]
+}
