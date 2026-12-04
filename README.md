@@ -26,6 +26,19 @@ Other formats may be rejected. Paths escaping the project directory and
 network protocols are rejected. The JSON report includes project filenames;
 review it before sharing.
 
+### Start from an existing media folder
+
+```sh
+python3 clipmanifest.py --init ./my-edit --output ./my-edit/project.json
+python3 clipmanifest.py ./my-edit/project.json
+```
+
+This recursively lists files with supported media extensions. It skips hidden
+files, hidden directories, and symlinks, and does not probe or modify any
+footage. Add expected metadata to the resulting manifest before auditing.
+Omit `--output` to print a preview. An output file must be inside the scanned
+folder (at its root), and an existing file is never overwritten.
+
 Exit codes: **0** every item passes, **1** a file is missing, unprobeable or
 mismatched, **2** input/tool failure. Integration tests need `ffmpeg` and
 `ffprobe`; they generate tiny synthetic media and remove it afterward.
