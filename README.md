@@ -30,6 +30,10 @@ Exit codes: **0** every item passes, **1** a file is missing, unprobeable or
 mismatched, **2** input/tool failure. Integration tests need `ffmpeg` and
 `ffprobe`; they generate tiny synthetic media and remove it afterward.
 
+## Support
+
+If this project saves you time, you can [buy me a coffee](https://buymeacoffee.com/aurorauap) to support its development.
+
 ## License
 
 [MIT](LICENSE).
